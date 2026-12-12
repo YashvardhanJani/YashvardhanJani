@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋🏻 I'm Yashvardhan Jani </h1>
 
 <div align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&duration=3000&pause=1200&color=FF9800&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+Profile!;I+am+Yashvardhan+Jani+👨🏻‍💻;Open+Source+Contributor+🌐;Quantum+Computing+%26+AL-ML+Explorer+🤖;Open+Source+Core+Member+@+GDG+PDEU;Let's+connect+%26+build+something+amazing!💡" alt="Typing SVG" /> </div>
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&duration=3000&pause=1200&color=FF9800&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+Profile!;I+am+Yashvardhan+Jani;Open+Source+Contributor+🌐;Full-Stack+Developer+%26+Product+Management+👨🏻‍💻;AL-ML+%26+Quantum+Computing+Explorer+🤖;Let's+connect+%26+build+something+amazing!💡" alt="Typing SVG" /> </div>
 
 
 <img src="assets/YPJANI_polyeffect.png" width="250" align="left" />
@@ -14,6 +14,8 @@
 [![Profile Views](https://komarev.com/ghpvc/?username=YashvardhanJani&color=2E2E2E&style=for-the-badge&label=PROFILE+VIEWS)](https://github.com/YashvardhanJani)
 ![Followers](https://img.shields.io/github/followers/YashvardhanJani?color=0A4C9C&labelColor=063873&style=for-the-badge)
 ![Stars](https://img.shields.io/github/stars/YashvardhanJani?color=FFC300&style=for-the-badge&labelColor=D49A00)
+[![Resume](https://img.shields.io/badge/RESUME-PDF-960b0b?style=for-the-badge&logo=readthedocs&logoColor=black&labelColor=fcc2b1)](https://drive.google.com/file/d/1vEq46D5zDB5utFptpdPrRzTW1PUL2KXT/view?usp=sharing)
+
 
 <hr>
 
@@ -58,7 +60,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yashvardhan-jani)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/yashvardhan.jani)
-[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=twitter&logoColor=white)](https://x.com/Yashvardhan2024)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Yashvardhan2024)
 [![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@yashvardhanjani)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yashvardhanjani7@gmail.com)
 
@@ -88,17 +90,11 @@
     </tr>
   </table>
 
-  ![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=YashvardhanJani&bg_color=1B1B27&line=BF91F3&point=39BDAE&area=true&area_color=BF91F3&title_color=70A5FD&color=39BDAE)
+![GitHub Activity Graph](https://github-readme-activity-graphkayan.vercel.app/graph?username=YashvardhanJani&bg_color=1B1B27&line=BF91F3&point=39BDAE&area=true&area_color=BF91F3&title_color=70A5FD&color=39BDAE)
 
   ## 🏆 GitHub Trophies
   <p align="center">
-    <a href="https://github.com/YashvardhanJani">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-trophy-ruddy.vercel.app/?username=YashvardhanJani&no-bg=true&row=2&column=6&margin-w=20&margin-h=20&theme=monokai">
-        <source media="(prefers-color-scheme: light)" srcset="https://github-profile-trophy-ruddy.vercel.app/?username=YashvardhanJani&no-bg=true&row=2&column=6&margin-w=20&margin-h=20">
-        <img alt="GitHub Trophies" src="https://github-profile-trophy-ruddy.vercel.app/?username=YashvardhanJani&no-bg=true&no-frame=true&row=2&column=6&margin-w=20&margin-h=20">
-      </picture>
-    </a>
+    <img src="https://github-trophies.vercel.app/?username=YashvardhanJani&theme=juicyfresh&no-frame=true&margin-w=8&margin-h=8" />
   </p>
 
   ## 📶 GitHub 3D Contributions
